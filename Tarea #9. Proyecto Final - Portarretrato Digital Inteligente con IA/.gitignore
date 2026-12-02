@@ -1,0 +1,97 @@
+# Carpetas de salida
+#
+# Todo lo que está aquí lo genera la aplicación al correr, así que no
+# tiene caso guardarlo en el repositorio. Juntas pesan unos 67 MB.
+
+salidas/
+salidas_color/
+comparacion_ia_manual/
+comparacion_modelos/
+comparacion_voces/
+prueba_caras_app/
+prueba_codeformer/
+prueba_voz/
+
+# Las fotografías de prueba
+#
+# Son fotos personales y familiares. No se suben, y además pesan.
+
+pruebas/
+fotos_old/
+
+# En multimedia/ solo se suben los videos de prueba con licencia libre
+# (anteriores/), sus créditos y sus resultados guardados. No se suben:
+# - las fotos, que son personales, ni sus resultados guardados;
+# - los videos de películas, que tienen todos los derechos reservados, ni
+#   los clips recortados de ellos ni sus resultados guardados.
+
+multimedia/**/*.jpg
+multimedia/**/*.jpeg
+multimedia/**/*.png
+multimedia/**/*.webp
+multimedia/**/*.bmp
+multimedia/*.mp4
+multimedia/elegidos/
+
+# Las fotografias de opciones_adicionales/ salen de una descarga que no trae
+# su licencia, asi que se quedan en la computadora para la demostracion y no
+# se publican
+
+multimedia/opciones_adicionales/
+multimedia/anteriores/atardecer_tatooine.mp4
+multimedia/.procesado/foto_*/
+multimedia/.procesado/video_268793b15e913da2_*/
+multimedia/.procesado/video_e71ad1074ffa226e_*/
+multimedia/.procesado/video_e9171b3c36e0b679_*/
+multimedia/.procesado/video_79ab05ad2f0b61c9_*/
+
+# La línea base de calidad
+#
+# La genera comparar_calidad.py --crear y pesa 6.3 MB. Se vuelve a
+# generar en cualquier momento, así que no se guarda.
+
+linea_base/
+linea_nueva/
+
+# Resultados de las mediciones
+#
+# Son de esta computadora en particular y cambian en cada corrida.
+
+medicion_*.json
+salida_*.txt
+prueba_color.txt
+prueba2.txt
+
+# Modelos optimizados, si se llegan a generar
+
+modelos_optimizados/
+
+# Los modelos de AnimeGANv3. La app los descarga sola del GitHub del autor
+# la primera vez que se usan, así que no se suben
+
+modelos/
+
+# Python
+
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Borradores que se quedan solo en la computadora: el plan de
+# optimización y las versiones previas del diseño, ya integradas en app.py
+
+borradores/
+
+# Respaldos y archivos sueltos del editor
+#
+# Las copias que se dejan antes de una modificacion grande llevan un nombre
+# del tipo app.py.antes_de_oscar, y tampoco se suben.
+
+*.previo
+*.antes_de_*
+*.bak
+~$*
+Thumbs.db
+desktop.ini
